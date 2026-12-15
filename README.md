@@ -6,18 +6,18 @@
 &#x20; \<img src="[https://komarev.com/ghpvc/?username=VinayakKelagar&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=VinayakKelagar\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile views"/>
 \</p>
 
-\<img align="right" alt="Coding" width="380" src="Images/portfolio.gif"/>
+\<img align="right" alt="Coding" width="350" src="Images/portfolio.gif"/>
 
 ### 👨‍💻 About Me
 
 - 🚗 Currently working as an **AUTOSAR Developer at Bosch Global Software Technologies**.
-- 💼 Experienced in **Automotive Embedded Software Development and ADAS Radar ECU projects**.
+- 💼 Experienced in Automotive Embedded Software Development and ADAS Radar ECU projects.
 - 💻 Specializing in **Embedded C/C++, Modern C++ (C++14/17) and Classic AUTOSAR**.
-- 🔧 Working with automotive diagnostics, including **DEM, DCM, DTC management and UDS (ISO 14229)**.
+- 🔧 Experienced in automotive diagnostics: **DEM, DCM, DTC and UDS (ISO 14229)**.
 - 📡 Familiar with automotive communication protocols and ECU debugging.
 - 🧪 Interested in software quality, unit testing, debugging and test automation.
-- 🌱 Continuously learning modern C++, Embedded Linux and emerging automotive technologies.
-- 🎯 Interested in **AUTOSAR BSW, Embedded Software, ADAS and Autonomous Driving**.
+- 🌱 Continuously learning Modern C++, Embedded Linux and emerging automotive technologies.
+- 🎯 Interested in AUTOSAR BSW, Embedded Software, ADAS and Autonomous Driving.
 
 ### 🛠️ Technical Skills
 
@@ -44,7 +44,7 @@
 - CMake
 - Git
 - Jenkins
-- Linux / QNX exposure
+- Linux / QNX
 
 **Automotive Standards & Methodologies**
 
@@ -71,9 +71,9 @@
 
 ### 📊 GitHub Statistics
 
-\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=VinayakKelagar&show_icons=true&theme=default](https://github-readme-stats.vercel.app/api?username=VinayakKelagar\&show_icons=true\&theme=default)" alt="GitHub Stats"/> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=VinayakKelagar&show_icons=true&theme=default](https://github-readme-stats.vercel.app/api?username=VinayakKelagar\&show_icons=true\&theme=default)" alt="GitHub Stats"/> \</p>
 
-\<p>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VinayakKelagar&layout=compact&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=VinayakKelagar\&layout=compact\&theme=default)" alt="Top Languages"/> \</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VinayakKelagar&layout=compact&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=VinayakKelagar\&layout=compact\&theme=default)" alt="Top Languages"/> \</p>
 
 ---
 
