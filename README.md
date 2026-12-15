@@ -1,63 +1,80 @@
+# Hi 👋, I'm Vinayak Kelagar
 
-<h1 align="center">Hi 👋, I'm Vinayak Kelagar</h1>
-<h3 align="center">Student at KLE Institute of Technology</h3>
+### Automotive Embedded Software Engineer | C++ | AUTOSAR | ADAS
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=VinayakKelagar&label=Profile%20views&color=0e75b6&style=flat" alt="Vinayakkelagar" /> </p>
+\<p align="left">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=VinayakKelagar&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=VinayakKelagar\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile views"/>
+\</p>
 
+\<img align="right" alt="Coding" width="380" src="Images/portfolio.gif"/>
 
-<img align="right" alt="GIF" width="512" height="384" src="Images/portfolio.gif" />
+### 👨‍💻 About Me
 
-- 👀 I’m interested in **Web Development** and **Android Development**
-- 🌱 I’m currently learning **Android Backend**
-- 💞️ I’m looking to collaborate on any **Android backend development Projects**
-- 📫 How to reach me **vinayakkelagar7@gmail.com**
+- 🚗 Currently working as an **AUTOSAR Developer at Bosch Global Software Technologies**.
+- 💼 Experienced in **Automotive Embedded Software Development and ADAS Radar ECU projects**.
+- 💻 Specializing in **Embedded C/C++, Modern C++ (C++14/17) and Classic AUTOSAR**.
+- 🔧 Working with automotive diagnostics, including **DEM, DCM, DTC management and UDS (ISO 14229)**.
+- 📡 Familiar with automotive communication protocols and ECU debugging.
+- 🧪 Interested in software quality, unit testing, debugging and test automation.
+- 🌱 Continuously learning modern C++, Embedded Linux and emerging automotive technologies.
+- 🎯 Interested in **AUTOSAR BSW, Embedded Software, ADAS and Autonomous Driving**.
 
-<h3 align="left">Connect with me:</h3>
-<a href="www.linkedin.com/in/vinayak-kelagar-ab911117b">
-  <img align="left" alt="Rakesh's Linkein" width="40" height="40" src="https://img.icons8.com/color/48/fa314a/linkedin.png"/>
-</a>
-<a href="https://www.hackerrank.com/vinayakkelagar7">
-  <img align="left" alt="Rakesh's Hackerrank"  width="40" height="40" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/HackerRank_Icon-1000px.png/330px-HackerRank_Icon-1000px.png" />
-</a>
-<a href="https://medium.com/@vinayakkelagar7">
-  <img align="left" alt="Vinayak's Medium" width="22px" height="40" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg" />
-</a>
-<a href="https://cybervk.blogspot.com/">
-  <img align="left" alt="Vinayak's Blog" width="22px" height="40" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/blogger.svg" />
-</a>
+### 🛠️ Technical Skills
 
+**Programming Languages**
 
-<br/>
-<br/>
+- C
+- C++ (C++14 / C++17)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.w3.org/html/" target="_blank">
-    <img src="https://img.icons8.com/color/48/000000/html-5--v1.png" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img src="https://img.icons8.com/color/48/000000/css3.png" alt="css3" width="40" height="40"/>
-  </a> 
-  <a href="https://www.w3schools.com/js/" target="_blank">
-    <img src="https://img.icons8.com/color/50/000000/java.png" alt="css3" width="40" height="40"/>
-  </a> 
-  <a href="https://www.w3schools.com/js/" target="_blank">
-    <img src="https://img.icons8.com/color/50/000000/javascript--v1.png" alt="css3" width="40" height="40"/>
-  </a> 
-  <a href="https://getbootstrap.com" target="_blank">
-    <img src="https://img.icons8.com/color/48/000000/bootstrap.png" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank">
-    <img src="https://www.pngkit.com/png/full/101-1010012_c-programming-icon-c-programming-language-logo.png" alt="C Program" height="40"/> 
-  </a> 
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.icons8.com/color/48/4a90e2/git.png" alt="git" width="40" height="40"/> 
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img src="https://www.logo.wine/a/logo/GitHub/GitHub-Icon-White-Logo.wine.svg" alt="github" width="40" height="40"/> 
-  </a> 
-</p>
+**Automotive & AUTOSAR**
 
-![Vinayak's github stats](https://github-readme-stats.vercel.app/api?username=VinayakKelagar&show_icons=true&title_color=0299da&icon_color=ff5e00&text_color=2ee300&bg_color=fff0)
+- Classic AUTOSAR
+- AUTOSAR DEM / DCM
+- Diagnostic Trouble Codes (DTC)
+- UDS – ISO 14229
+- ADAS Radar ECU Development
+- CAN Communication
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VinayakKelagar&langs_count=8&layout=compact&text_color=2ee300&bg_color=fff0)
+**Tools & Technologies**
+
+- Vector CANoe
+- CANalyzer
+- Lauterbach Trace32
+- GoogleTest (GTest)
+- CMake
+- Git
+- Jenkins
+- Linux / QNX exposure
+
+**Automotive Standards & Methodologies**
+
+- ISO 26262 – Functional Safety
+- ASPICE
+- Agile / Scrum
+- V-Model
+
+### 🚀 Areas of Interest
+
+- Automotive Embedded Software Development
+- AUTOSAR BSW Development
+- ECU Diagnostics and Communication
+- Modern C++ Development
+- ADAS and Radar Systems
+- Autonomous Driving Technologies
+- Software Testing and Automation
+
+### 🤝 Let's Connect
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/vinayak-kelagar-ab911117b](https://www.linkedin.com/in/vinayak-kelagar-ab911117b)" target="\_blank">     \<img src="[https://img.icons8.com/color/48/linkedin.png](https://img.icons8.com/color/48/linkedin.png)" alt="LinkedIn" width="40" height="40"/>   \</a>   \<a href="[https://github.com/VinayakKelagar](https://github.com/VinayakKelagar)" target="\_blank">     \<img src="[https://img.icons8.com/fluency/48/github.png](https://img.icons8.com/fluency/48/github.png)" alt="GitHub" width="40" height="40"/>   \</a>   \<a href="[https://www.hackerrank.com/vinayakkelagar7](https://www.hackerrank.com/vinayakkelagar7)" target="\_blank">     \<img src="[https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/HackerRank_Icon-1000px.png/330px-HackerRank_Icon-1000px.png](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/HackerRank_Icon-1000px.png/330px-HackerRank_Icon-1000px.png)" alt="HackerRank" width="40" height="40"/>   \</a>   \<a href="[https://medium.com/@vinayakkelagar7](https://medium.com/@vinayakkelagar7)" target="\_blank">     \<img src="[https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg](https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/medium.svg)" alt="Medium" width="40" height="40"/>   \</a>   \<a href="[https://cybervk.blogspot.com/](https://cybervk.blogspot.com/)" target="\_blank">     \<img src="[https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/blogger.svg](https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/blogger.svg)" alt="Blog" width="40" height="40"/>   \</a> \</p>
+
+📧 **Email:** [vinayakkelagar7@gmail.com](mailto\:vinayakkelagar7@gmail.com)
+
+### 📊 GitHub Statistics
+
+\<p>   \<img src="[https://github-readme-stats.vercel.app/api?username=VinayakKelagar&show_icons=true&theme=default](https://github-readme-stats.vercel.app/api?username=VinayakKelagar\&show_icons=true\&theme=default)" alt="GitHub Stats"/> \</p>
+
+\<p>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=VinayakKelagar&layout=compact&theme=default](https://github-readme-stats.vercel.app/api/top-langs/?username=VinayakKelagar\&layout=compact\&theme=default)" alt="Top Languages"/> \</p>
+
+---
+
+⭐ *Passionate about building reliable, efficient and safety-critical automotive software.*
